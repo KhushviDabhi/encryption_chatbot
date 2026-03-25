@@ -1,0 +1,157 @@
+Data Encryption - Complete Knowledge Base
+
+1. WHAT IS DATA ENCRYPTION?
+Data encryption is the process of converting plain text or readable data into an unreadable format called ciphertext using an algorithm and a key. Only authorized parties with the correct decryption key can convert the ciphertext back to its original readable form.
+
+2. WHY IS ENCRYPTION IMPORTANT?
+- Protects sensitive data from unauthorized access
+- Ensures data privacy and confidentiality
+- Prevents data breaches and cyber attacks
+- Required for regulatory compliance (GDPR, HIPAA, PCI-DSS)
+- Secures data during transmission over networks
+- Protects stored data on devices and servers
+
+3. TYPES OF ENCRYPTION
+
+3.1 Symmetric Encryption
+- Uses the same key for both encryption and decryption
+- Faster than asymmetric encryption
+- Examples: AES, DES, 3DES, RC4
+- Used for: encrypting large amounts of data
+
+3.2 Asymmetric Encryption
+- Uses a public key for encryption and a private key for decryption
+- Slower but more secure for key exchange
+- Examples: RSA, ECC, Diffie-Hellman
+- Used for: secure email, digital signatures, SSL/TLS handshake
+
+4. COMMON ENCRYPTION ALGORITHMS
+
+4.1 AES (Advanced Encryption Standard)
+- Most widely used symmetric encryption algorithm
+- Key sizes: 128-bit, 192-bit, 256-bit
+- Used in Wi-Fi security, file encryption, VPNs
+- Considered unbreakable with current technology
+
+4.2 RSA (Rivest-Shamir-Adleman)
+- Most popular asymmetric encryption algorithm
+- Key sizes: 1024-bit, 2048-bit, 4096-bit
+- Used in SSL/TLS certificates, digital signatures
+- Security based on difficulty of factoring large numbers
+
+4.3 DES (Data Encryption Standard)
+- Old symmetric encryption algorithm
+- Key size: 56-bit
+- Now considered insecure and outdated
+- Replaced by 3DES and AES
+
+4.4 3DES (Triple DES)
+- Applies DES algorithm three times
+- More secure than DES but slower
+- Being phased out in favor of AES
+
+4.5 ECC (Elliptic Curve Cryptography)
+- Modern asymmetric encryption algorithm
+- Smaller key sizes with same security as RSA
+- Used in mobile devices, IoT devices
+- More efficient than RSA
+
+5. ENCRYPTION IN PRACTICE
+
+5.1 SSL/TLS (Secure Sockets Layer / Transport Layer Security)
+- Encrypts data transmitted between web browser and server
+- HTTPS websites use SSL/TLS encryption
+- Protects login credentials, credit card info, personal data
+- TLS is the updated and more secure version of SSL
+
+5.2 End-to-End Encryption (E2EE)
+- Data is encrypted on sender's device
+- Only the recipient can decrypt and read the message
+- Used in WhatsApp, Signal, iMessage
+- Even the service provider cannot read the messages
+
+5.3 Database Encryption
+- Encrypts data stored in databases
+- Protects sensitive customer information
+- Types: Transparent Data Encryption (TDE), Column-level encryption
+- Used in banking, healthcare, e-commerce systems
+
+5.4 File and Disk Encryption
+- Encrypts entire hard drives or individual files
+- Examples: BitLocker (Windows), FileVault (Mac)
+- Protects data if device is lost or stolen
+- Uses AES-256 encryption
+
+5.5 Email Encryption
+- Encrypts email content and attachments
+- Examples: PGP (Pretty Good Privacy), S/MIME
+- Prevents unauthorized reading of emails
+- Uses both symmetric and asymmetric encryption
+
+6. ENCRYPTION KEYS
+
+6.1 What is an Encryption Key?
+- A string of bits used by encryption algorithm
+- Determines the output of encryption and decryption
+- Longer keys provide stronger security
+- Must be kept secret and secure
+
+6.2 Key Management
+- Process of generating, storing, and protecting encryption keys
+- Weak key management can compromise strong encryption
+- Keys should be regularly rotated and updated
+- Hardware Security Modules (HSM) used for secure key storage
+
+7. HASHING vs ENCRYPTION
+- Hashing is one-way, cannot be reversed
+- Encryption is two-way, can be decrypted with key
+- Hashing used for: password storage, data integrity checks
+- Common hash algorithms: MD5, SHA-1, SHA-256
+- Encryption used for: protecting data that needs to be recovered
+
+8. ENCRYPTION STANDARDS AND COMPLIANCE
+
+8.1 GDPR (General Data Protection Regulation)
+- European law requiring protection of personal data
+- Recommends encryption as a security measure
+- Non-compliance can result in heavy fines
+
+8.2 HIPAA (Health Insurance Portability and Accountability Act)
+- US law protecting medical information
+- Requires encryption of patient health data
+- Applies to healthcare providers and insurers
+
+8.3 PCI-DSS (Payment Card Industry Data Security Standard)
+- Requires encryption of cardholder data
+- Applies to all businesses handling credit card payments
+- Mandates strong encryption for data transmission and storage
+
+9. COMMON ENCRYPTION ATTACKS
+
+9.1 Brute Force Attack
+- Trying all possible keys until correct one is found
+- Prevented by using longer key sizes
+
+9.2 Man-in-the-Middle Attack
+- Attacker intercepts communication between two parties
+- Prevented by SSL/TLS and certificate verification
+
+9.3 Dictionary Attack
+- Using list of common passwords to break encryption
+- Prevented by using strong, unique passwords and salting
+
+9.4 Side-Channel Attack
+- Exploiting physical implementation of encryption system
+- Uses timing, power consumption, or electromagnetic emissions
+
+10. BEST PRACTICES FOR DATA ENCRYPTION
+- Always use strong, up-to-date encryption algorithms (AES-256, RSA-2048)
+- Regularly rotate and update encryption keys
+- Use HTTPS for all web communications
+- Encrypt sensitive data both at rest and in transit
+- Implement proper key management practices
+- Use end-to-end encryption for messaging applications
+- Keep encryption software and libraries updated
+- Never store encryption keys with encrypted data
+- Use multi-factor authentication alongside encryption
+- Regularly audit and test encryption implementations
